@@ -6,7 +6,7 @@ This also uses the lgpio library and Eugene's lgpio wrapper. The lgpio wrapper i
 
 Below is a screen grab of the running program listening to a local radio station near the Calgary, Alberta, Canada area. 
 
-
+![](https://github.com/eugenedakin/Xojo-Si470x-FM-Receiver-Raspberry-Pi/blob/main/ScreenGrab.png)
 
 Here is a picture of the breadboard diagram. 
 
