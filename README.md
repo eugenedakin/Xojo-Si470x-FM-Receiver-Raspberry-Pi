@@ -6,10 +6,11 @@ This also uses the lgpio library and Eugene's lgpio wrapper. The lgpio wrapper i
 
 Below is a screen grab of the running program listening to a local radio station near the Calgary, Alberta, Canada area. 
 
+
+
 Here is a picture of the breadboard diagram. 
 
-
-![](https://github.com/eugenedakin/Xojo-4538-Load-Cell-10-Kg-I2C/blob/main/4538WiringDiagram.png)
+![](https://github.com/eugenedakin/Xojo-Si470x-FM-Receiver-Raspberry-Pi/blob/main/Si470x_Breadboard_Rev1.png)
 
 The lgpio library can be installed Raspberry Pi OS (24 Dec 2026) and instructions are available at https://github.com/joan2937/lg (updated 2024)
 
